@@ -1,0 +1,25 @@
+FERPA: KEY PROVISIONS FOR AI COMPLIANCE
+
+WHAT IS FERPA?
+The Family Educational Rights and Privacy Act (FERPA) protects the privacy of student education records maintained by schools that receive federal funding.
+
+BASIC RIGHTS
+- Students have the right to inspect and review their educational records
+- Students can request amendments to inaccurate records
+- Schools must obtain written consent before disclosing personally identifiable information from education records
+
+DE-IDENTIFICATION STANDARDS
+Data is considered de-identified under FERPA when:
+- Student name, ID number, or other direct identifiers are removed
+- Any combination of characteristics that would allow identification is removed
+- The data processor agrees not to identify students
+
+THIRD-PARTY TOOL CONSIDERATIONS
+Before using AI tools with educational data:
+1. Verify the tool's data handling practices
+2. Ensure student data is de-identified
+3. Obtain appropriate institutional approval
+4. Document your data sharing practices
+
+VIOLATIONS AND PENALTIES
+FERPA violations can result in loss of federal funding, legal liability, and institutional sanctions. Always err on the side of caution with student data.

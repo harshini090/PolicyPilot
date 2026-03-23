@@ -1,0 +1,31 @@
+HIPAA DE-IDENTIFICATION GUIDANCE
+
+HIPAA OVERVIEW
+The Health Insurance Portability and Accountability Act (HIPAA) protects personal health information (PHI) in healthcare settings. Researchers and healthcare providers must understand de-identification requirements.
+
+WHAT DATA NEEDS PROTECTION?
+Any health information that can be linked to an individual is PHI, including:
+- Medical records and diagnostic information
+- Billing and claims data
+- Dates of service and appointments
+- Any identifier (name, MRN, phone, email, social security number)
+
+DE-IDENTIFICATION METHODS
+Safe Harbor Method: Remove all of the following identifiers:
+- Names, addresses, phone numbers, fax numbers, email addresses
+- Medical record numbers, health insurance numbers, account numbers
+- Birth dates, admission/discharge dates (keep only year)
+- Genetic information
+- Any unique identifying numbers or codes
+
+Expert Determination: A qualified expert can assess whether re-identification risk is minimal
+
+RESEARCH AND AI TOOLS
+De-identified data CAN generally be used without HIPAA restrictions, but ensure:
+- De-identification is performed correctly using Safe Harbor or Expert Determination
+- No re-identification attempts are made
+- Data processors sign Business Associate Agreements when required
+- Your IRB has reviewed the research protocol
+
+PENALTIES FOR VIOLATIONS
+Willful HIPAA violations can result in fines up to $50,000 per violation, plus civil and criminal liability.

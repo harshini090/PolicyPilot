@@ -1,0 +1,24 @@
+UC AI ACCEPTABLE USE POLICY
+
+OVERVIEW
+The University of Cincinnati is committed to responsible AI adoption. This policy outlines acceptable uses of AI tools like BearcatGPT in teaching, research, and administrative functions.
+
+PERMITTED USES
+- Using BearcatGPT to brainstorm ideas, outline research papers, or draft administrative documents
+- Analyzing de-identified or public domain data with AI tools
+- Generating conceptual frameworks or summaries for learning purposes
+- Using AI to improve accessibility of course materials
+
+PROHIBITED USES
+- Submitting AI-generated work as your own without attribution
+- Using AI to analyze sensitive student data without proper de-identification
+- Using university resources to train external AI models
+- Using AI tools to create unauthorized copies of copyrighted academic materials
+
+STUDENT DATA GUIDELINES
+Students must not submit personally identifiable information to external AI tools unless explicitly de-identified. All student work containing feedback must be kept confidential and not shared with AI systems without explicit consent.
+
+RESEARCH CONSIDERATIONS
+Faculty should document AI tool usage in research methodology sections. Consult your IRB before using AI in human subjects research. Ensure compliance with data privacy regulations when using AI.
+
+For questions, contact the Office of Information Technology.
